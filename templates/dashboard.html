@@ -1,0 +1,20 @@
+<h2>Dashboard</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Usuário</th>
+        <th>Ações</th>
+    </tr>
+
+    {% for user in usuarios %}
+    <tr>
+        <td>{{ user[0] }}</td>
+        <td>{{ user[1] }}</td>
+        <td>
+            <a href="/edit/{{ user[0] }}">Editar</a>
+            <a href="/delete/{{ user[0] }}">Deletar</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
